@@ -7,3 +7,8 @@ The project contains 5 folders:
 * 3rdparty: third-party libraries. Do not modify.
 
 ### Code structure
+The code is divided in folders to keep the project organized. There are two main folders:
+* devices
+* ctrl
+*devices* contains all the code necessary to interact with actuators and sensors connected to the nano satellite (motors, coils, alignment sensor, current sensors, imu, ecc)
+*ctrl* contains the code for the attitude controller and the sensor fusion functions
