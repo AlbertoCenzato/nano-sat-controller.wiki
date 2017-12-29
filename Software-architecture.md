@@ -5,3 +5,5 @@ The project contains 5 folders:
 * [resources](https://github.com/AlbertoCenzato/nano-sat-controller/tree/master/resources): it contains all the files needed by the executable at runtime, this folder should be placed in the same directory where the executable is (if you [installed](https://github.com/AlbertoCenzato/nano-sat-controller/wiki/Installation-guide) the software with [compile.sh](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/scripts/compile.sh) it is already there). For the moment the only file in resources folder is [nanosat.json](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/resources/nanosat.json), the configuration file for the executable. This file contains all the calibration parameters for controller and devices. To change this parameters you can simply modify nanosat.json and restart NanoSatController.exe, no need for re-compile.
 * [scripts](https://github.com/AlbertoCenzato/nano-sat-controller/tree/master/scripts): contains all the scripts necessary for compiling the project and installing the software.
 * 3rdparty: third-party libraries. Do not modify.
+
+### Code structure
