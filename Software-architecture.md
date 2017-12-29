@@ -1,1 +1,7 @@
-Software architecture
+### Folder structure
+The project contains 5 folders:
+* include: contains all the header files (.hpp or .h). These files are necessary for C++ to know which functions and classes will be defined in the source files (.cpp). The header files are the place you should start with when reading the code; they provide a brief overview of the software architecture without unnecessary implementation details; furthermore they contain the documentation for functions and classes.
+* src: contains all the source files (.cpp). These files are where the real code actually is. The first file you should look at is main.cpp (or simple_main.cpp for an easy example). All the other files contain the implementation for classes and functions declared in headers.
+* resources: it contains all the files needed by the executable at runtime, this folder should be placed in the same directory where the executable is (if you installed the software with compile.sh it is already there). For the moment the only file in resources folder is nanosat.json, the configuration file for the executable. This file contains all the calibration parameters for controller and devices. To change this parameters you can simply modify nanosat.json and restart NanoSatController.exe, no need for re-compile.
+* scripts: contains all the scripts necessary for compiling the project and installing the software.
+* 3rdparty: third-party libraries. Do not modify.
