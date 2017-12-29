@@ -18,4 +18,8 @@ if it does not start probably you should change the permissions:
 
 then try running the script again, this time should work.
 
+Compiling from source takes a while. If OpenCV is not installed in the system it will be downloaded, compiled and installed; it could take several hours.
+
+Once the script has finished you will find NanoSatelliteController.exe in /home/pi/NanoSatController
+
 ### Installing using CMake
