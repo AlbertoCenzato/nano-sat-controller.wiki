@@ -11,5 +11,5 @@ The code is divided in folders to keep the project organized. There are two main
 * devices
 * ctrl
 
-*devices* contains all the code necessary to interact with actuators and sensors connected to the nano satellite (motors, coils, alignment sensor, current sensors, imu, ecc)  
-*ctrl* contains the code for the attitude controller and the sensor fusion functions
+__devices__ contains all the code necessary to interact with actuators and sensors connected to the nano satellite (motors, coils, alignment sensor, current sensors, imu, ecc)  
+__ctrl__ contains the code for the attitude controller and the sensor fusion functions
