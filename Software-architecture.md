@@ -13,3 +13,8 @@ The code is divided in folders to keep the project organized. There are two main
 
 __devices__ contains all the code necessary to interact with actuators and sensors connected to the nano satellite (motors, coils, alignment sensor, current sensors, imu, ecc)  
 __ctrl__ contains the code for the attitude controller and the sensor fusion functions
+
+
+__utils__ contains all the configuration settings, the implementation of vectors and matrixes, the logger, and the user interface  
+__self_test__ contains the classes used by devices for automatic diagnostics  
+Finally in __test__ there are some functions used for testing the devices and their calibration
