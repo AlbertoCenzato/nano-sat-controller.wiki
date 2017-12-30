@@ -21,9 +21,9 @@ Finally in __test__ there are some functions used for testing the devices and th
 
 
 ### Using the code
-The main class you should use is [NanoSat](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/include/NanoSat.hpp); it represents the whole nano satellite. Once instantiated with a default `Settings` object it setups the connections with the devices and tests them. Now you can do multiple things:
+The main class you should use is [NanoSat](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/include/NanoSat.hpp#L71); it represents the whole nano satellite. Once instantiated with a default `Settings` object it setups the connections with the devices and tests them. Now you can do multiple things:
 * query the `NanoSat` for a specific device using its _get_ functions (e.g. `getIMU()`). If multiple similar devices are attached to the nano satellite you can specify which one you need using the axis it is attached to (e.g. `getDCMotor(Axis::X)`)
-* move the nano satellite. In oder to do this pass an `Operation` to its `move()` function. An [Operation](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/include/ctrl/Controller.hpp) is specified by three actuators (one per axis), an IMU and a final state to reach.
+* move the nano satellite. In oder to do this pass an `Operation` to its `move()` function. An [Operation](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/include/ctrl/Controller.hpp#L55) is specified by three actuators (one per axis), an IMU and a final state to reach.
 * test if all the attached devices are properly connected using `selfTest()` function.  
 `std::cout << nanoSat.selfTest() << std::endl;` will print a description of the test results.
 * move the nano satellite into its _home_ position calling the `performHoming()` function.
