@@ -43,3 +43,33 @@ Now you can do multiple things:
 * move the nano satellite into its _home_ position calling the `performHoming()` function.
 
 For more examples read [simple_main.cpp](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/src/simple_main.cpp) and [main.cpp](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/src/main.cpp)
+
+### Devices
+If you need to read from a specific sensor or spin a motor then the first thing to do is to get a pointer to the object of interest:  
+
+`utils::Settings settings;`  
+`NanoSat satellite(settings.nanoSat);`  
+`auto motor = satellite.getDCMotor(utils::Axis::X);`  
+
+Now that you have a pointer you can spin it:  
+
+`motor->act(125);`
+
+it should spin forwards at half its maximum speed.  
+To stop it give it 0 velocity:
+
+`motor->act(0);`
+
+Every actuator (dc motors and coils) has an `act()` function that receives an input in the range [-255,+255].
+
+To read a sensor retrieve a pointer to it:
+
+`utils::Settings settings;`  
+`NanoSat satellite(settings.nanoSat);`  
+`auto currentSensor = satellite.getCurrentSensor(utils::Axis::X);`
+
+then you can read the values:
+
+`auto values = currentSensor->read();`
+
+Every sensor has a `read()` function that returns a `std::vector<double>` containing sensor readings and a more specific function (usually read__DeviceName__()) that returns the values with a more precise data type. For example CurrentSensor has the function [readCurrent()](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/include/devices/CurrentSensor.hpp#L61) that returns a `float`, while Accelerometer has the function [readAccel()](https://github.com/AlbertoCenzato/nano-sat-controller/blob/master/include/devices/Accelerometer.hpp#L66) that returns a `sat::utils::Vector3f` (a three-dimensional vector of float)
