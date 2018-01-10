@@ -14,7 +14,7 @@ and execute the script
  
 if it does not start probably you should change the permissions:
 
-`chmod +x ./scripts/compile.sh`
+`chmod u+x ./scripts/compile.sh`
 
 then try running the script again, this time should work.
 
