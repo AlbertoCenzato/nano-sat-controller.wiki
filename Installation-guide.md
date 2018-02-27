@@ -1,4 +1,4 @@
-### Installing using the script (suggested)
+### Build using the script (suggested)
 Using the script the installation procedure should be easy.  
 Simply clone the repository into the Raspberry (internet connection required of course) with command:
 
@@ -10,11 +10,11 @@ Then enter the repository folder
 
 and execute the script
 
-`./scripts/compile.sh`
+`./scripts/build.sh`
  
 if it does not start probably you should change the permissions:
 
-`chmod u+x ./scripts/compile.sh`
+`chmod u+x ./scripts/build.sh`
 
 then try running the script again, this time should work.
 
@@ -30,4 +30,4 @@ Once the script has finished you will find NanoSatelliteController.exe in /home/
 `cmake -DCMAKE_BUILD_TYPE=Release ..`  
 `make -j3`
 
-In build folder you will find NanoSatController.exe. If you move it in another directory somewhere else remember to put in that same directory the [resources](https://github.com/AlbertoCenzato/nano-sat-controller/tree/master/resources) directory
+In build folder you will find NanoSatController.exe. If you move it in another directory remember to put in that same directory the [resources](https://github.com/AlbertoCenzato/nano-sat-controller/tree/master/resources) directory
